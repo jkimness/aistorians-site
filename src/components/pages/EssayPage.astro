@@ -106,6 +106,7 @@ const jsonLd = faqLd ? [article, faqLd] : article;
         <div class="name">{t.author}</div>
         <p>{bio}</p>
         <div class="links">
+          <a class="arrow-link" href={ROUTES.contact[lang]}>{copy(lang).home.primary}</a>
           <a class="arrow-link" href={ROUTES.services[lang]}>{t.nav.services}</a>
           <a class="arrow-link" href={ROUTES.about[lang]}>{t.nav.about}</a>
         </div>
