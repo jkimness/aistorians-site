@@ -2,6 +2,7 @@
 title: "Create a Tradition"
 deck: "A small town in Georgia has the answer to the future of branding in the AI era."
 date: 2026-09-23
+modified: 2026-12-29
 lang: en
 ep: 4
 cover: "./images/create-a-tradition/cover-tradition.webp"

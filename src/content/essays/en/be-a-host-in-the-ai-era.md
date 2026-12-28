@@ -2,6 +2,7 @@
 title: "Be a Host"
 deck: "When Buffett left the stage, half of Omaha stayed home: in the AI era, the host is the new influencer."
 date: 2026-10-06
+modified: 2026-12-29
 lang: en
 ep: 3
 cover: "./images/be-a-host-in-the-ai-era/01.webp"

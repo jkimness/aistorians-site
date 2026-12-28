@@ -1,4 +1,5 @@
 ---
+import { SITE } from '../../site';
 import Base from '../../layouts/Base.astro';
 import '../../styles/essay.css';
 import Newsletter from '../../components/Newsletter.astro';
@@ -13,8 +14,15 @@ const { x } = Astro.props;
 const t = UI.en;
 const { Content } = await render(x);
 const path = thoughtPath(x.id.split('/').pop()!);
+const article = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: x.data.title,
+  description: x.data.deck, mainEntityOfPage: SITE.url + path, inLanguage: 'en',
+  image: SITE.url + '/og-default.png', datePublished: x.data.date.toISOString(),
+  dateModified: (x.data.modified ?? x.data.date).toISOString(),
+  author: { '@type': 'Person', name: 'Jae Kim', url: SITE.url + ROUTES.about.en },
+};
 ---
-<Base lang="en" title={`${x.data.title} | ai storians`} description={x.data.deck || x.data.title} path={path} alternates={{ en: path }} type="article">
+<Base jsonLd={article} lang="en" title={`${x.data.title} | ai storians`} description={x.data.deck || x.data.title} path={path} alternates={{ en: path }} type="article">
   <div class="progress" aria-hidden="true"></div>
   <article class="article">
     <header class="article-head">

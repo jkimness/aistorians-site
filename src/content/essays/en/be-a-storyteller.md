@@ -2,6 +2,7 @@
 title: "Be a Storyteller"
 deck: "Information is now infinite and attention is not, so in the AI era the storyteller is the person who connects the two."
 date: 2026-10-08
+modified: 2026-12-29
 lang: en
 ep: 9
 cover: "./images/be-a-storyteller/00_cover_brunch.webp"

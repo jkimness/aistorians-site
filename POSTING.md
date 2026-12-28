@@ -12,6 +12,7 @@ title: "Own the Road"
 deck: "한 줄 요약. 검색 결과 설명으로도 쓰인다. 160자 안."
 date: 2026-10-15
 lang: en
+# modified: 2026-10-31  실제 수정한 날만 기록한다. 날짜는 YYYY-MM-DD 형식.
 ep: 7                 # ai storians 회차일 때만. 제목 앞에 "ai storians ep.7" 이 붙는다. 아니면 이 줄을 지운다
 cover: "./images/own-the-road/01_slack_teams.webp"   # 없으면 이 줄을 지운다. 남색 커버가 자동으로 그려진다
 coverAlt: ""

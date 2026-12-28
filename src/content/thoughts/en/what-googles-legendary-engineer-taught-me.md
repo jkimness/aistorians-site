@@ -2,6 +2,7 @@
 title: "What Google’s legendary engineer taught me"
 deck: "Google, Jeff Dean, Gemini, the future of AI and big tech. What Google’s Chief Scientist taught me."
 date: 2026-08-29
+modified: 2026-12-29
 lang: en
 ---
 
