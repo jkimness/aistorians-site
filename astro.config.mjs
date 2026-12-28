@@ -24,6 +24,7 @@ for (const [folder, route] of [['essays/en', '/ai-storians'], ['thoughts/en', '/
 export default defineConfig({
   // www is the live canonical host today (LinkedIn and Substack links point at it)
   site: 'https://www.aistorians.com',
+  vite: { resolve: { alias: { "site-fonts.css": fs.realpathSync(siteConfig.koLive ? "src/styles/korean-fonts.css" : "src/styles/english-fonts.css") } } },
   // keep the exact Squarespace URLs (/ai-storians/<slug>, no trailing slash)
   trailingSlash: 'never',
   build: { format: 'file' },
