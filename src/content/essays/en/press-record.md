@@ -2,10 +2,11 @@
 title: "Press Record"
 deck: "The Beatles won a 2025 Grammy because Lennon once pressed record, and in the AI era, a past that AI can’t read barely exists."
 date: 2026-10-08
+modified: 2026-12-29
 lang: en
 ep: 6
 cover: "./images/press-record/01.webp"
-coverAlt: ""
+coverAlt: "The Beatles and a Grammy trophy in a headline about their 2025 win"
 source: "https://www.aistorians.com/ai-storians/press-record"
 ---
 
@@ -13,7 +14,7 @@ February 2025. The Grammy Awards. The nominees for Best Rock Performance are rea
 
 The Beatles.
 
-![](./images/press-record/01.webp)
+![The Beatles and a Grammy trophy in a headline about their 2025 win](./images/press-record/01.webp)
 
 John Lennon had been dead for 44 years. The band had broken up nearly 55 years earlier.
 
@@ -135,7 +136,7 @@ Trust and responsibility now pass through AI. Make it possible for AI to vouch f
 
 Lennon could not have known that a cassette from one night would win a Grammy nearly fifty years later. His son Sean walked up to accept it.
 
-![](./images/press-record/02.webp)
+![Sean Ono Lennon holding a Grammy on stage](./images/press-record/02.webp)
 
 We don't know either. We can't know when, or in what form, the record we leave today will sing again.
 

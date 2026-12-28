@@ -15,6 +15,7 @@ const essays = defineCollection({
       title: z.string(),
       deck: z.string().default(''),            // one-line summary, also the meta description
       date: z.coerce.date(),
+      modified: z.coerce.date().optional(),
       lang: z.enum(['en', 'ko']),
       ep: z.number().int().positive().optional(), // ai storians episode number, shown in the title only
       cover: image().optional(),               // lead image; a drawn cover is used when absent
@@ -38,6 +39,7 @@ const thoughts = defineCollection({
     title: z.string(),
     deck: z.string().default(''),
     date: z.coerce.date(),
+      modified: z.coerce.date().optional(),
     lang: z.enum(['en', 'ko']).default('en'),
     draft: z.boolean().default(false),
   }),

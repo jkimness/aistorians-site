@@ -33,6 +33,8 @@ const pageTitle = d.ep != null ? plain : `${d.title} | ai storians`;
 const og = d.cover ? (await getImage({ src: d.cover, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src : '/og-default.png';
 const article = {
   '@context': 'https://schema.org', '@type': 'Article', headline: plain, description: d.deck,
+  image: new URL(og, SITE.url).href,
+  dateModified: (d.modified ?? d.date).toISOString(),
   datePublished: d.date.toISOString(), inLanguage: lang, mainEntityOfPage: SITE.url + path,
   author: { '@type': 'Person', name: 'Jae Kim', alternateName: '제이킴모건', url: SITE.url + ROUTES.about.en },
   publisher: { '@type': 'Organization', name: 'ai storians', url: SITE.url },
@@ -104,6 +106,7 @@ const jsonLd = faqLd ? [article, faqLd] : article;
         <div class="name">{t.author}</div>
         <p>{bio}</p>
         <div class="links">
+          <a class="arrow-link" href={ROUTES.contact[lang]}>{copy(lang).home.primary}</a>
           <a class="arrow-link" href={ROUTES.services[lang]}>{t.nav.services}</a>
           <a class="arrow-link" href={ROUTES.about[lang]}>{t.nav.about}</a>
         </div>

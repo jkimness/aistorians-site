@@ -4,3 +4,12 @@ preview/
 .astro/
 .DS_Store
 *.log
+/CLAUDE.md
+/BUILD_STATE.md
+/DEPLOY.md
+/scripts/convert-log.txt
+/scripts/convert-content.mjs
+/src/content/essays/ko
+
+/.env*
+/private/

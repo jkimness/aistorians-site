@@ -2,6 +2,7 @@
 title: "We are all historians of the AI Age: ai Storians"
 deck: "The most futuristic technology ever built is made, one hundred percent, of the past."
 date: 2026-08-27
+modified: 2026-10-31
 lang: en
 ep: 1
 cover: "./images/we-are-all-historians-of-the-ai-age-ai-storians/cover-historians.webp"

@@ -2,10 +2,11 @@
 title: "Own the Road"
 deck: "Slack built the better product and Microsoft won anyway: in the AI era, features get copied, and whoever owns distribution takes it all."
 date: 2026-10-15
+modified: 2026-12-29
 lang: en
 ep: 7
 cover: "./images/own-the-road/01_slack_teams.webp"
-coverAlt: ""
+coverAlt: "A single path ends at a cliff opposite a network of roads leading to many destinations"
 source: "https://www.aistorians.com/ai-storians/own-the-road"
 ---
 
@@ -33,7 +34,7 @@ Microsoft bundled Teams into Office and handed it out. Slack had to talk every t
 
 Teams was already installed.
 
-![](./images/own-the-road/01_slack_teams.webp)
+![A single path ends at a cliff opposite a network of roads leading to many destinations](./images/own-the-road/01_slack_teams.webp)
 
 This one is uncomfortable.
 
@@ -149,7 +150,7 @@ What gets common: intelligence, information, features, content, code.
 
 What gets rare: the road that carries them. Relationships, lists, channels, distribution.
 
-![](./images/own-the-road/02_common_rare.webp)
+![Identical packages leave a factory while a small group gathers under a tree](./images/own-the-road/02_common_rare.webp)
 
 The age of the makers is ending.
 
