@@ -5,7 +5,7 @@ date: 2026-08-27
 lang: en
 ep: 2
 cover: "./images/be-a-messenger/thumbnail-messenger-is-the-message.webp"
-coverAlt: ""
+coverAlt: "Messenger is the Message in white on navy"
 source: "https://www.aistorians.com/ai-storians/be-a-messenger"
 faqInBody: true
 faq:
@@ -60,7 +60,7 @@ Planning a trip with ChatGPT. Asking it for your horoscope. Running translations
 
 Don’t take my word for it. OpenAI teamed up with economists, analyzed the messages of 700 million users, and published the results itself. About 80% of ChatGPT usage was advice, information lookup, and writing.
 
-![](./images/be-a-messenger/01_openai_usage.webp)
+![ChatGPT usage chart showing the share of work related messages falling from 47% to 27%](./images/be-a-messenger/01_openai_usage.webp)
 
 The share of work-related messages actually fell from 47% to 27% in a single year. OpenAI admitted, in its own study, what most of us suspected: people didn’t build systems with AI. They got a chatbot that suits them.
 
@@ -146,7 +146,7 @@ And the people proving it in real time are the people building the AI era with t
 
 July 24, 2026. Jensen Huang opened an X account.
 
-![](./images/be-a-messenger/02_jensen_x.webp)
+![Jensen Huang’s verified profile identifying him as founder and CEO of NVIDIA](./images/be-a-messenger/02_jensen_x.webp)
 
 This is a man who ran a company for more than 30 years without touching social media. While the CEOs of Intel and AMD posted busily for years, he alone stayed silent. That man collected 10,000 followers within 20 minutes of showing up. And his first post wasn’t a product ad. It was a policy letter on why open models matter.
 
@@ -178,7 +178,7 @@ Once you notice the current, the next story becomes impossible to wave off.
 
 **4\. The Burger Battle**
 
-![](./images/be-a-messenger/03_burger_battle.webp)
+![Two fast food executives take a bite of their burgers side by side](./images/be-a-messenger/03_burger_battle.webp)
 
 In February, the CEO of McDonald’s posted an Instagram video of himself eating a new burger. He took a bite so small, and kept calling the burger “the product,” that the entire internet turned him into a punchline.
 

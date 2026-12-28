@@ -28,9 +28,9 @@ That’s *people*.
 
 Before I explain why this matters, I want you to read the email Jeff Dean sent out. It’s long. But this email has everything. Far better than what I can offer.
 
-![](./images/what-googles-legendary-engineer-taught-me/01_email.webp)
+![Opening of Jeff Dean’s farewell email to Google employees about leaving to start a public benefit corporation](./images/what-googles-legendary-engineer-taught-me/01_email.webp)
 
-![](./images/what-googles-legendary-engineer-taught-me/02_email.webp)
+![Jeff Dean lists projects from his years at Google and thanks his colleagues](./images/what-googles-legendary-engineer-taught-me/02_email.webp)
 
   
 
@@ -88,7 +88,7 @@ A 58-year-old legend decided he wanted to try “something new, in a smaller set
 
 Sundar Pichai and Alphabet, instead of making a scene to keep him, chose to become a founding investor and Cloud partner. Pichai congratulated him publicly: “It’s been a privilege to work with Jeff and Sanjay.”
 
-![](./images/what-googles-legendary-engineer-taught-me/03_pichai.webp)
+![Sundar Pichai thanks Jeff Dean for 27 years at Google and wishes him and Sanjay well](./images/what-googles-legendary-engineer-taught-me/03_pichai.webp)
 
   
 

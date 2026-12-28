@@ -5,7 +5,7 @@ date: 2026-10-17
 lang: en
 ep: 10
 cover: "./images/rule-the-ai-era/00_cover_brunch.webp"
-coverAlt: ""
+coverAlt: "A crowd funnels through a narrow opening toward a small group"
 source: "https://www.aistorians.com/ai-storians/rule-the-ai-era"
 ---
 
@@ -23,7 +23,7 @@ About 20 million, 0.2%, watch work that used to take weeks get done in a single 
 
 And then about 5,000 people. Inside the labs, they live in a world where thousands of agents work together for weeks at a time.
 
-![](./images/rule-the-ai-era/01_karpathy_funnel_en.webp)
+![Four estimates of AI use narrow from six billion people to about five thousand](./images/rule-the-ai-era/01_karpathy_funnel_en.webp)
 
 It is the same AI.
 
@@ -105,7 +105,7 @@ This series was a record of that difference.
 
 Back to Karpathy's post. Two lines stayed with me.
 
-![](./images/rule-the-ai-era/02_karpathy_x_post.webp)
+![Andrej Karpathy’s post describing the gap between different groups of AI users](./images/rule-the-ai-era/02_karpathy_x_post.webp)
 
 The first.
 

@@ -5,7 +5,7 @@ date: 2026-10-06
 lang: en
 ep: 3
 cover: "./images/be-a-host-in-the-ai-era/01.webp"
-coverAlt: ""
+coverAlt: "A packed auditorium with spectators on several levels facing a brightly lit stage"
 source: "https://www.aistorians.com/ai-storians/be-a-host-in-the-ai-era"
 definition:
   term: "Host"
@@ -29,7 +29,7 @@ Once a year, 40,000 investors make the trip to Omaha, Nebraska. People call it t
 
 The Berkshire Hathaway annual meeting. Sixty years and running.
 
-![](./images/be-a-host-in-the-ai-era/01.webp)
+![A packed auditorium with spectators on several levels facing a brightly lit stage](./images/be-a-host-in-the-ai-era/01.webp)
 
 This year, Berkshire posted record results. Earnings doubled.
 
@@ -55,7 +55,7 @@ By Strava's own count, run club participation grew 59% in a single year, and the
 
 Meanwhile, the bar is emptying. The share of American adults who drink has fallen to the lowest point in Gallup's 90 years of polling, and global alcohol companies have watched $830 billion in market value evaporate.
 
-![](./images/be-a-host-in-the-ai-era/02.webp)
+![Runner in a white club shirt and cap on a city street](./images/be-a-host-in-the-ai-era/02.webp)
 
 A half-empty arena in Omaha. A packed run crew on a Friday night.
 
@@ -151,7 +151,7 @@ Koreatown Run Club, Los Angeles. A neighborhood meetup two people started in 201
 
 Nike didn't buy content. It bought an attendance sheet: 800 people in one neighborhood, every Thursday night.
 
-![](./images/be-a-host-in-the-ai-era/03.webp)
+![Koreatown Run Club’s Instagram profile with highlights for runs and events](./images/be-a-host-in-the-ai-era/03.webp)
 
 As I wrote in Be a Messenger, there are only two things a human can guarantee in the AI era: trust and accountability. Becoming a host means carrying both under your own name.
 
