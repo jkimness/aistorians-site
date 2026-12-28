@@ -2,6 +2,7 @@
 title: "Press Record"
 deck: "The Beatles won a 2025 Grammy because Lennon once pressed record, and in the AI era, a past that AI can’t read barely exists."
 date: 2026-10-08
+modified: 2026-12-29
 lang: en
 ep: 6
 cover: "./images/press-record/01.webp"

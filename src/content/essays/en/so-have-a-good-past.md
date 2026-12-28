@@ -2,6 +2,7 @@
 title: "So, Have a Good Past"
 deck: "AI, the most future-facing technology in history, is quietly repricing the one thing you can’t fake."
 date: 2026-10-07
+modified: 2026-12-29
 lang: en
 ep: 5
 cover: "./images/so-have-a-good-past/04.webp"

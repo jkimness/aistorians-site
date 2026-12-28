@@ -2,6 +2,7 @@
 title: "Rule the AI Era"
 deck: "Ten Wednesdays, nine sentences, three words: the ai storians finale on what AI can never make, and what it takes to rule the AI era."
 date: 2026-10-17
+modified: 2026-12-29
 lang: en
 ep: 10
 cover: "./images/rule-the-ai-era/00_cover_brunch.webp"

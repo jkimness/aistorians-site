@@ -2,6 +2,7 @@
 title: "Be a Messenger"
 deck: "One farewell email erased 200 billion dollars from Google's market cap. Information is cheap. The messenger is the message."
 date: 2026-08-27
+modified: 2026-12-29
 lang: en
 ep: 2
 cover: "./images/be-a-messenger/thumbnail-messenger-is-the-message.webp"
