@@ -15,6 +15,9 @@ let n = 0;
 for (const f of walk(dist)) {
   if (!f.endsWith('.html')) continue;
   const dir = f.slice(0, -5);
+  if (/^(?:ai-storians|daily-thought|ko\/essays)\/[^/]+$/.test(path.relative(dist, dir).split(path.sep).join('/'))) {
+    fs.mkdirSync(dir, { recursive: true });
+  }
   if (fs.existsSync(dir) && fs.statSync(dir).isDirectory() && !fs.existsSync(path.join(dir, 'index.html'))) {
     fs.copyFileSync(f, path.join(dir, 'index.html'));
     n++;
