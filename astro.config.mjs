@@ -7,6 +7,7 @@ import fs from 'node:fs';
 
 // site.config.json: koLive false = English only (Korean pages are not published, see postbuild).
 const siteConfig = JSON.parse(fs.readFileSync(new URL('./site.config.json', import.meta.url), 'utf8'));
+/** @param {string} page */
 const isKo = (page) => /^\/ko(\/|$)/.test(new URL(page).pathname);
 
 export default defineConfig({
