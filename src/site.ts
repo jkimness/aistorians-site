@@ -8,10 +8,8 @@ export const SITE = {
   author: { en: 'Jae Kim', ko: '제이킴모건' },
   email: 'jkim@aistorians.com',
   founded: 2026,
-  // Contact form: Web3Forms (free). Get the key at https://web3forms.com with
-  // jkim@aistorians.com (the key arrives by email) and paste it here. The key is
-  // public by design. While it is empty, the form falls back to the visitor's mail app.
-  web3formsKey: '',
+  // This public form ID is embedded in the generated HTML. Configure it at build time.
+  web3formsKey: import.meta.env.PUBLIC_WEB3FORMS_KEY?.trim() ?? '',
 };
 
 export const LINKS = {
