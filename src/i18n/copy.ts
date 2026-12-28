@@ -8,8 +8,8 @@ export const COPY = {
       speaking: { title: 'Speaking, Jae Kim', description: 'Talks on AI, records, trust, and judgment for teams, leaders, and client events. In Korean or English.' },
       contact: { title: 'Contact Jae Kim', description: 'AI business integration, advertising and marketing, speaking and lectures. Tell me what you have in mind.' }, // approved 2026-10-28
       about: { title: 'About Jae Kim', description: 'Writer of ai storians, former PR strategist at Edelman, co-host of FIRE사이드챗.' },
-      writing: { title: 'Writing, ai storians', description: "Essays on what AI means for the people who don't build it. Newest first." }, // DRAFT
-      podcast: { title: 'FIRE사이드챗, the podcast', description: 'A Korean tech news show, co-hosted with a semiconductor engineer.' }, // DRAFT
+      writing: { title: 'Writing, ai storians', description: "Essays on what AI means for the people who don't build it. Newest first." }, // approved 2026-12-29
+      podcast: { title: 'FIRE사이드챗, the podcast', description: 'A Korean tech news show, co-hosted with a semiconductor engineer.' }, // approved 2026-12-29
     },
     home: {
       kicker: 'Jae Kim',
@@ -29,7 +29,7 @@ export const COPY = {
         { key: 'speaking', title: 'Speaker & Lectures', text: "Keynotes, lectures, and workshops on what AI changes and what it never will. For teams, leaders, and clients who don't build AI but have to work with it.", link: 'See the talks' },
       ],
       podcastTitle: 'FIRE사이드챗',
-      podcastText: 'A Korean tech news show, co-hosted with a semiconductor engineer.', // DRAFT
+      podcastText: 'A Korean tech news show, co-hosted with a semiconductor engineer.', // approved 2026-12-29
       // approved 2026-10-28: the general call, now that services are more than speaking
       finalTitle: 'Have a project or an event in mind?',
       finalText: "Tell me what you need. I'll reply within two business days.",
@@ -37,7 +37,7 @@ export const COPY = {
     },
     newsletter: {
       lines: ['Information is cheap. Access is nearly free.', 'Interpretation is expensive. Trust is the most expensive.'],
-      sub: 'Get new essays by email. Free.', // DRAFT
+      sub: 'Get new essays by email. Free.', // approved 2026-12-29
       button: 'Subscribe free',
     },
     services: {
@@ -104,7 +104,7 @@ export const COPY = {
       formatsTitle: 'Formats',
       formats: ['Keynote, 40 to 60 minutes', 'Workshop, 2 to 3 hours', 'Fireside chat, on stage with your host', 'In Korean or English'],
       bioTitle: 'Speaker bio',
-      bio: 'Jae Kim writes ai storians, essays on what AI means for the people who don\'t build it. A former PR strategist at Edelman, where Jae led communication strategy for luxury brands such as Chanel and Ananti, and a communications strategist at Jackson Dawson, Jae spent a decade shaping stories for brands. Today Jae is an AI strategy consultant, lecturer, and speaker on the future of AI and branding in the AI era, and co-hosts FIRE사이드챗, a Korean tech news show.', // DRAFT
+      bio: 'Jae Kim writes ai storians, essays on what AI means for the people who don\'t build it. A former PR strategist at Edelman, where Jae led communication strategy for luxury brands such as Chanel and Ananti, and a communications strategist at Jackson Dawson, Jae spent a decade shaping stories for brands. Today Jae is an AI strategy consultant, lecturer, and speaker on the future of AI and branding in the AI era, and co-hosts FIRE사이드챗, a Korean tech news show.', // approved 2026-12-29
       faqTitle: 'Questions',
       faq: [
         { q: 'Where do you speak?', a: 'In person in Korea and the US, or online.' },
@@ -130,9 +130,9 @@ export const COPY = {
       },
       optional: 'optional',
       button: 'Send message',
-      mailButton: 'Open email app', // DRAFT
-      mailNote: 'Send the draft in your email app. If you use webmail, write directly to', // DRAFT
-      gmail: 'Write in Gmail', // DRAFT
+      mailButton: 'Open email app', // approved 2026-12-29
+      mailNote: 'Send the draft in your email app. If you use webmail, write directly to', // approved 2026-12-29
+      gmail: 'Write in Gmail', // approved 2026-12-29
       done: "Thank you. Your message is in. You'll hear back within two business days.",
       direct: 'Prefer email?',
     },
@@ -142,7 +142,7 @@ export const COPY = {
       photoAlt: 'Jae Kim',
       paras: [
         'Jae Kim writes about AI and investing, and about a harder question underneath both: not just how people survive the AI shift, but how they win it.',
-        'Jae writes ai storians, essays built on one idea: AI learned everything it knows from human records, so we are all historians of the AI era now.', // DRAFT
+        'Jae writes ai storians, essays built on one idea: AI learned everything it knows from human records, so we are all historians of the AI era now.', // approved 2026-12-29
         'Jae spent a decade shaping stories for brands. As a PR strategist at Edelman, Jae led communication strategy and PR for high-end luxury brands such as Chanel and Ananti, then went on to Jackson Dawson as a communications strategist.',
         'Today Jae works as an AI strategy consultant, helping companies and brands find their footing in the AI era, and as a lecturer and speaker on the future of AI and what branding means when machines read everything.',
         'Jae also writes Morgan Letter, an investing letter in Korean, and co-hosts FIRE사이드챗, a Korean tech news show.',
@@ -166,12 +166,12 @@ export const COPY = {
     writing: {
       kicker: 'ai storians',
       title: 'Writing',
-      lede: "Essays on what AI means for the people who don't build it. Newest first.", // DRAFT
+      lede: "Essays on what AI means for the people who don't build it. Newest first.", // approved 2026-12-29
     },
     podcast: {
       kicker: 'Podcast',
       title: 'FIRE사이드챗',
-      lede: 'A Korean tech news show, co-hosted with a semiconductor engineer.', // DRAFT
+      lede: 'A Korean tech news show, co-hosted with a semiconductor engineer.', // approved 2026-12-29
       // approved 2026-10-27 (translated from strategy v1 3.5)
       about: 'A writer who reached financial independence and a semiconductor engineer talk about tech. Not a stock picking show. A tech news show.',
       hostsTitle: 'Hosts',
