@@ -43,7 +43,7 @@ Except the waiting list for tickets closed in the 1970s. It has never reopened. 
 
 The Masters Tournament. A golf event that started in 1934.
 
-![](./images/create-a-tradition/tradition-1.webp)
+![Masters Tournament logo with a flag on a yellow map of the United States](./images/create-a-tradition/tradition-1.webp)
 
 Why does a letter about AI talk about a golf tournament? Hear me out.
 
@@ -51,7 +51,7 @@ In an era where AI is replacing everything, this old, analog, stubborn tournamen
 
 The 2025 final round of the Masters peaked at 19.5 million viewers, the best since 2018. The other three majors draw 4 to 6 million for their finales. You have to add all three together to approach the Masters. And the Masters doesn’t even spread its broadcast across multiple networks.
 
-![](./images/create-a-tradition/tradition-2.webp)
+![The Masters pulls ahead of other golf majors in search interest over time](./images/create-a-tradition/tradition-2.webp)
 
 On Google Trends, averaged over the last 22 years, the Masters alone matches the other three majors combined. **The gap widens every year.**
 
@@ -89,7 +89,7 @@ It looks insane. The entire business of sports is built on selling broadcast rig
 
 Watch how detailed that control goes. At Augusta, nearly everything you can see is green.
 
-![](./images/create-a-tradition/tradition-3.webp)
+![Montage of Masters traditions including the green jacket, the course and the menu](./images/create-a-tradition/tradition-3.webp)
 
 (image: @themasters)
 
@@ -125,7 +125,7 @@ The half-century waiting list, you already know. It doesn’t stop there. Player
 
 And then, the **phones**. It’s 2026, yet the Masters still bans phones at the gate. While every conference, tournament, and event on Earth chases maximum viral reach, the Masters walks the other way. Every other tournament, you will see phones, everywhere.
 
-![](./images/create-a-tradition/tradition-4.webp)
+![Spectators watch a golfer from behind the ropes](./images/create-a-tradition/tradition-4.webp)
 
 Every access point restricted. Every access point controlled by the Masters.
 
@@ -177,7 +177,7 @@ On Wednesday, the day before the tournament, Augusta holds the Par 3 Contest. Th
 
 The caddies all wear white jumpsuits. The champion receives the green jacket. Since 1949. The person who helps the new champion into it is last year’s champion. Also tradition. And the champion hosts the next year’s Champions Dinner.
 
-![](./images/create-a-tradition/tradition-5.webp)
+![Masters champions wearing green jackets gather for a group portrait](./images/create-a-tradition/tradition-5.webp)
 
 (image: BBC Sport)
 
