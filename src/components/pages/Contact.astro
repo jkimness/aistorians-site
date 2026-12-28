@@ -2,12 +2,13 @@
 import Base from '../../layouts/Base.astro';
 import PageHead from '../PageHead.astro';
 import { ROUTES, UI, type Lang } from '../../i18n';
-import { copy } from '../../i18n/copy';
+import { COPY, copy } from '../../i18n/copy';
 import { SITE } from '../../site';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const c = copy(lang);
 const t = UI[lang];
+const mail = COPY.en.contact;
 const f = c.contact.fields;
 const types = c.contact.types;
 const s = c.services;
@@ -28,6 +29,12 @@ const typeList = [
   <section class="section">
     <div class="wrap grid">
       <form class="form contact-form-col" method="post" action={action} enctype={enctype} style="grid-column:1 / span 8">
+        {!live && lang === 'en' && (
+          <div class="mail-note field--full" id="mail-note">
+            <p>{mail.mailNote} <a href={action}>{SITE.email}</a>.</p>
+            <a class="arrow-link" href={`https://mail.google.com/mail/?view=cm&to=${SITE.email}`} target="_blank" rel="noopener noreferrer">{mail.gmail}</a>
+          </div>
+        )}
         {live && <>
           <input type="hidden" name="access_key" value={SITE.web3formsKey} />
           <input type="hidden" name="subject" value={subject} />
@@ -67,7 +74,7 @@ const typeList = [
 
         <div class="field field--full"><label for="message">{f.message}</label><textarea id="message" name="message" required></textarea></div>
         <div class="form-foot">
-          <button class="btn" type="submit">{c.contact.button}</button>
+          <button class="btn" type="submit" aria-describedby={!live && lang === 'en' ? 'mail-note' : undefined}>{!live && lang === 'en' ? mail.mailButton : c.contact.button}</button>
         </div>
       </form>
       <aside class="contact-aside">

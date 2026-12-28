@@ -1,11 +1,3 @@
-// Page copy. Source of truth: vault "03 Site/aistorians.com 카피 v2.md" (approved 2026-10-20)
-// and "0 Aistorians Website - Content & Copy v1.md" (verified lines, marked v1).
-// Lines approved by 대표님 on 2026-10-27 are marked 'approved 2026-10-27'.
-// Lines written for the 2026-10-27 restructure (Services, no series, new headline) are marked DRAFT
-// until 대표님 OKs them. Unmarked lines are the 2026-10-20 approved copy.
-// 2026-10-27 evening: the whole English side went through a plain English copy review (대표님 request).
-// English first: the Korean block is frozen and will be retranslated from the final English.
-// 2026-10-28: 대표님 OK'd the English for launch ("이정도면 영문 홈페이지 바로 배포하자"), so the English DRAFT lines are approved 2026-10-28.
 import type { Lang } from './index';
 
 export const COPY = {
@@ -16,12 +8,11 @@ export const COPY = {
       speaking: { title: 'Speaking, Jae Kim', description: 'Talks on AI, records, trust, and judgment for teams, leaders, and client events. In Korean or English.' },
       contact: { title: 'Contact Jae Kim', description: 'AI business integration, advertising and marketing, speaking and lectures. Tell me what you have in mind.' }, // approved 2026-10-28
       about: { title: 'About Jae Kim', description: 'Writer of ai storians, former PR strategist at Edelman, co-host of FIRE사이드챗.' },
-      writing: { title: 'Writing, ai storians', description: "Weekly essays on what AI means for the people who don't build it. In English and Korean, newest first." }, // approved 2026-10-28
-      podcast: { title: 'FIRE사이드챗, the podcast', description: 'A Korean tech news show, co-hosted with a semiconductor engineer. New episodes every Wednesday and Friday.' },
+      writing: { title: 'Writing, ai storians', description: "Essays on what AI means for the people who don't build it. Newest first." }, // approved 2026-12-29
+      podcast: { title: 'FIRE사이드챗, the podcast', description: 'A Korean tech news show, co-hosted with a semiconductor engineer.' }, // approved 2026-12-29
     },
     home: {
       kicker: 'Jae Kim',
-      // approved 2026-10-27 (대표님 wording). The second sentence is set in the accent color.
       headline: ['Know where the AI world is heading.', 'Build your solution based on the future.'],
       primary: 'Get in touch', // approved 2026-10-28 (was 'Start a conversation')
       // approved 2026-10-27: links only
@@ -34,13 +25,11 @@ export const COPY = {
       services: [
         // approved 2026-10-28: plain English, matched to the three things the service does
         { key: 'ai', title: 'AI Business Integration', text: 'Put AI to work in your business. I help leadership teams define their story for the AI era, build AI content systems a small team can run, and research new markets.', link: 'See how it works' },
-        // approved 2026-10-28 (Edelman sentence removed by 대표님 2026-10-27)
         { key: 'marketing', title: 'Advertising & Marketing', text: 'Advertising, sponsorship, and partnership inquiries. Plus marketing consulting for your brand.', link: 'See the options' },
-        // title by 대표님 2026-10-27 ('Speaker & Lectures'); text approved 2026-10-28
         { key: 'speaking', title: 'Speaker & Lectures', text: "Keynotes, lectures, and workshops on what AI changes and what it never will. For teams, leaders, and clients who don't build AI but have to work with it.", link: 'See the talks' },
       ],
       podcastTitle: 'FIRE사이드챗',
-      podcastText: 'A Korean tech news show, co-hosted with a semiconductor engineer. New episodes every Wednesday and Friday.',
+      podcastText: 'A Korean tech news show, co-hosted with a semiconductor engineer.', // approved 2026-12-29
       // approved 2026-10-28: the general call, now that services are more than speaking
       finalTitle: 'Have a project or an event in mind?',
       finalText: "Tell me what you need. I'll reply within two business days.",
@@ -48,7 +37,7 @@ export const COPY = {
     },
     newsletter: {
       lines: ['Information is cheap. Access is nearly free.', 'Interpretation is expensive. Trust is the most expensive.'],
-      sub: 'New essays by email, once a week. Free.', // approved 2026-10-28
+      sub: 'Get new essays by email. Free.', // approved 2026-12-29
       button: 'Subscribe free',
     },
     services: {
@@ -115,7 +104,7 @@ export const COPY = {
       formatsTitle: 'Formats',
       formats: ['Keynote, 40 to 60 minutes', 'Workshop, 2 to 3 hours', 'Fireside chat, on stage with your host', 'In Korean or English'],
       bioTitle: 'Speaker bio',
-      bio: 'Jae Kim writes ai storians, weekly essays in English and Korean on what AI means for the people who don\'t build it. A former PR strategist at Edelman, where Jae led communication strategy for luxury brands such as Chanel and Ananti, and a communications strategist at Jackson Dawson, Jae spent a decade shaping stories for brands. Today Jae is an AI strategy consultant, lecturer, and speaker on the future of AI and branding in the AI era, and co-hosts FIRE사이드챗, a Korean tech news show.',
+      bio: 'Jae Kim writes ai storians, essays on what AI means for the people who don\'t build it. A former PR strategist at Edelman, where Jae led communication strategy for luxury brands such as Chanel and Ananti, and a communications strategist at Jackson Dawson, Jae spent a decade shaping stories for brands. Today Jae is an AI strategy consultant, lecturer, and speaker on the future of AI and branding in the AI era, and co-hosts FIRE사이드챗, a Korean tech news show.', // approved 2026-12-29
       faqTitle: 'Questions',
       faq: [
         { q: 'Where do you speak?', a: 'In person in Korea and the US, or online.' },
@@ -141,6 +130,9 @@ export const COPY = {
       },
       optional: 'optional',
       button: 'Send message',
+      mailButton: 'Open email app', // approved 2026-12-29
+      mailNote: 'Send the draft in your email app. If you use webmail, write directly to', // approved 2026-12-29
+      gmail: 'Write in Gmail', // approved 2026-12-29
       done: "Thank you. Your message is in. You'll hear back within two business days.",
       direct: 'Prefer email?',
     },
@@ -150,7 +142,7 @@ export const COPY = {
       photoAlt: 'Jae Kim',
       paras: [
         'Jae Kim writes about AI and investing, and about a harder question underneath both: not just how people survive the AI shift, but how they win it.',
-        'Jae writes ai storians, weekly essays in English and Korean built on one idea: AI learned everything it knows from human records, so we are all historians of the AI era now.',
+        'Jae writes ai storians, essays built on one idea: AI learned everything it knows from human records, so we are all historians of the AI era now.', // approved 2026-12-29
         'Jae spent a decade shaping stories for brands. As a PR strategist at Edelman, Jae led communication strategy and PR for high-end luxury brands such as Chanel and Ananti, then went on to Jackson Dawson as a communications strategist.',
         'Today Jae works as an AI strategy consultant, helping companies and brands find their footing in the AI era, and as a lecturer and speaker on the future of AI and what branding means when machines read everything.',
         'Jae also writes Morgan Letter, an investing letter in Korean, and co-hosts FIRE사이드챗, a Korean tech news show.',
@@ -174,18 +166,17 @@ export const COPY = {
     writing: {
       kicker: 'ai storians',
       title: 'Writing',
-      lede: "Weekly essays on what AI means for the people who don't build it. In English and Korean, newest first.", // approved 2026-10-28
+      lede: "Essays on what AI means for the people who don't build it. Newest first.", // approved 2026-12-29
     },
     podcast: {
       kicker: 'Podcast',
       title: 'FIRE사이드챗',
-      lede: 'A Korean tech news show, co-hosted with a semiconductor engineer. New episodes every Wednesday and Friday.',
+      lede: 'A Korean tech news show, co-hosted with a semiconductor engineer.', // approved 2026-12-29
       // approved 2026-10-27 (translated from strategy v1 3.5)
       about: 'A writer who reached financial independence and a semiconductor engineer talk about tech. Not a stock picking show. A tech news show.',
       hostsTitle: 'Hosts',
       hosts: [
         { name: 'Jae Kim', text: 'Writer of ai storians.' },
-        // approved 2026-10-27, inside the agreed disclosure (KAIST BS, MS, PhD; big tech semiconductor engineer)
         { name: 'LK', text: 'KAIST BS, MS, and PhD. Semiconductor engineer at a big tech company.' },
       ],
       listen: 'Listen and watch',
@@ -208,7 +199,6 @@ export const COPY = {
     },
     home: {
       kicker: '제이킴모건',
-      // DRAFT 2026-10-27: Korean translation of 대표님 headline
       headline: ['AI 세상이 어디로 가는지 먼저 읽으세요.', '그 미래를 기준으로 솔루션을 만드세요.'],
       primary: '문의하기', // DRAFT
       links: [

@@ -33,6 +33,19 @@ const jsonLd = [
       <h1 class="hero-headline">{h.headline.map((line) => <span>{line}</span>)}</h1>
       <div class="hero-actions">
         <a class="btn" href={ROUTES.contact[lang]}>{h.primary}</a>
+        <a class="arrow-link" href={ROUTES.speaking[lang]}>{c.speaking.cta}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section latest">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">{t.latest}</h2>
+        <a class="arrow-link" href={ROUTES.writing[lang]}>{t.allEssays}</a>
+      </div>
+      <div class="cols">
+        {latest.map((e) => <Story e={e} lang={lang} />)}
       </div>
     </div>
   </section>
@@ -53,19 +66,7 @@ const jsonLd = [
     </div>
   </nav>
 
-  <section class="section latest">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title">{t.latest}</h2>
-        <a class="arrow-link" href={ROUTES.writing[lang]}>{t.allEssays}</a>
-      </div>
-      <div class="cols">
-        {latest.map((e) => <Story e={e} lang={lang} />)}
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:0">
+  <section class="section">
     <div class="wrap">
       <div class="section-head">
         <h2 class="section-title"><a href={ROUTES.services[lang]}>{h.servicesTitle}</a></h2>

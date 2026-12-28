@@ -2,10 +2,11 @@
 title: "Be the One Who Can Say Stop"
 deck: "Nobody rode the elevator until it had a brake, and in the age of AI agents, the person who can say stop holds the power."
 date: 2026-10-16
+modified: 2026-12-29
 lang: en
 ep: 8
 cover: "./images/be-the-one-who-can-say-stop/01_cover_brunch.webp"
-coverAlt: ""
+coverAlt: "A crowded elevator beside a man at the controls"
 source: "https://www.aistorians.com/ai-storians/be-the-one-who-can-say-stop"
 ---
 
@@ -55,7 +56,7 @@ An agent walking into Amazon to shop for you? A violation of its terms, Amazon s
 
 Shopify did the opposite and opened its door. That block and that opening turned into a debate across the whole industry.
 
-![](./images/be-the-one-who-can-say-stop/02_cnbc_muse.webp)
+![CNBC headline about Meta’s Muse agent challenging a profitable part of the economy](./images/be-the-one-who-can-say-stop/02_cnbc_muse.webp)
 
 To be honest, Amazon's block looks less like safety and more like protecting its lunch.
 
@@ -97,7 +98,7 @@ What he called out to the crowd is still on the record.
 
 "All safe, gentlemen, all safe."
 
-![](./images/be-the-one-who-can-say-stop/03_otis_1854.webp)
+![An axe falls beside an elevator platform that stays aloft above a crowd](./images/be-the-one-who-can-say-stop/03_otis_1854.webp)
 
 Here's the part that matters. The elevator, a machine for hauling things up, existed before Otis.
 
@@ -139,7 +140,7 @@ Do I really send this email? Do I really hit pay? Do I really ship this code?
 
 When execution is free, the bottleneck becomes approval.
 
-![](./images/be-the-one-who-can-say-stop/04_bottleneck_en.webp)
+![The bottleneck moves from execution to approval as agents take over tasks](./images/be-the-one-who-can-say-stop/04_bottleneck_en.webp)
 
 In the essay on messengers, I said AI never gives the final signature.
 
@@ -197,7 +198,7 @@ So who catches the error fast?
 
 In the AI era, this is who you need to be.
 
-![](./images/be-the-one-who-can-say-stop/05_three_eyes_en.webp)
+![Three ways to catch errors first, deep knowledge, broad common sense and eyes that see ahead](./images/be-the-one-who-can-say-stop/05_three_eyes_en.webp)
 
 First, someone who knows the field deeply.
 

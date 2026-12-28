@@ -12,6 +12,7 @@ title: "Own the Road"
 deck: "한 줄 요약. 검색 결과 설명으로도 쓰인다. 160자 안."
 date: 2026-10-15
 lang: en
+# modified: 2026-10-31  실제 수정한 날만 기록한다. 날짜는 YYYY-MM-DD 형식.
 ep: 7                 # ai storians 회차일 때만. 제목 앞에 "ai storians ep.7" 이 붙는다. 아니면 이 줄을 지운다
 cover: "./images/own-the-road/01_slack_teams.webp"   # 없으면 이 줄을 지운다. 남색 커버가 자동으로 그려진다
 coverAlt: ""
@@ -42,7 +43,8 @@ lang: en
 ## 4. 확인하고 올리기
 1. `npm run dev` 로 http://localhost:4321 에서 본다.
 2. `npm run build` 가 오류 없이 끝나는지 본다.
-3. 커밋하고 푸시하면 배포된다 (배포 설정 뒤부터).
+3. 브랜치에서 PR 을 열고 검사와 승인을 기다린다. main 에 합치면 바로 배포된다.
 
 ## 5. 공개 전 숨기기
+공개 저장소에 푸시한 파일은 누구나 읽을 수 있다. 검토 중인 글과 한국어 원고는 비공개로 보관한다.
 머리말에 `draft: true` 를 넣으면 사이트, RSS, sitemap 어디에도 나오지 않는다.

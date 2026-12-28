@@ -2,10 +2,11 @@
 title: "Be a Storyteller"
 deck: "Information is now infinite and attention is not, so in the AI era the storyteller is the person who connects the two."
 date: 2026-10-08
+modified: 2026-12-29
 lang: en
 ep: 9
 cover: "./images/be-a-storyteller/00_cover_brunch.webp"
-coverAlt: ""
+coverAlt: "Listeners gather around a fire as threads rise above the storyteller"
 source: "https://www.aistorians.com/ai-storians/be-a-storyteller"
 ---
 
@@ -13,7 +14,7 @@ source: "https://www.aistorians.com/ai-storians/be-a-storyteller"
 
 That is Walt Disney, played by Tom Hanks, in Saving Mr. Banks (2013).
 
-![](./images/be-a-storyteller/01_saving_mr_banks.webp)
+![A scene from Saving Mr. Banks about storytellers restoring order with imagination](./images/be-a-storyteller/01_saving_mr_banks.webp)
 
 In the film, Disney has spent twenty years chasing one writer. P.L. Travers, the author of Mary Poppins.
 
@@ -141,7 +142,7 @@ And Odysseus begins his own story. His first words:
 
 "What shall I tell you first, and what last?"
 
-![](./images/be-a-storyteller/03_odysseus_tells.webp)
+![Odysseus addresses a seated audience in a classical hall](./images/be-a-storyteller/03_odysseus_tells.webp)
 
 That night he tells everything. The one-eyed giant, the witch Circe, the Sirens, his journey to the land of the dead.  
 When he finishes, the king and his nobles pile gifts on him and give him a ship to carry him home.
@@ -165,7 +166,7 @@ Only then did he read on.
 
 People called it yojeonbeop. Roughly, "the art of summoning money."
 
-![](./images/be-a-storyteller/04_yojeonbeop.webp)
+![A storyteller reads beneath a stone bridge as listeners toss coins](./images/be-a-storyteller/04_yojeonbeop.webp)
 
 Sound familiar?  
 The TV episode that cuts off in the final minute. The next episode that plays automatically. The web novel chapter that ends one line before the pay button.  
@@ -231,7 +232,7 @@ The task is the conflict.
 The output format is the ending.  
 The harness is the stage.
 
-![](./images/be-a-storyteller/05_prompt_story_en.webp)
+![A prompt maps role to character, context to setting, task to conflict, output to ending and audience to stage](./images/be-a-storyteller/05_prompt_story_en.webp)
 
 A prompt is the story that lets you talk to an AI model most effectively.  
 Harness engineering is simply stringing those stories together into a full play.
@@ -288,7 +289,7 @@ Disney connected one writer's wound and the children of the world.
 
 The storyteller of the AI era connects models to people, models to models, and then brings all of it back to people.
 
-![](./images/be-a-storyteller/06_connector_en.webp)
+![Three connections in storytelling, from model to person, model to model and finally person to person](./images/be-a-storyteller/06_connector_en.webp)
 
 That connection is the story.  
 And the person who makes it is the storyteller.

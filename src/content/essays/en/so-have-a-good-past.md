@@ -2,10 +2,11 @@
 title: "So, Have a Good Past"
 deck: "AI, the most future-facing technology in history, is quietly repricing the one thing you can’t fake."
 date: 2026-10-07
+modified: 2026-12-29
 lang: en
 ep: 5
 cover: "./images/so-have-a-good-past/04.webp"
-coverAlt: ""
+coverAlt: "Jensen Huang concludes his advice with “And so have a good past.”"
 source: "https://www.aistorians.com/ai-storians/so-have-a-good-past"
 ---
 
@@ -29,11 +30,11 @@ And then, right there, Wilf picked up the phone. The man on the other end was Do
 
 That's how the company got funded. The engineer's name was Jensen Huang. The company was NVIDIA.
 
-![](./images/so-have-a-good-past/01.webp)
+![Jensen Huang quotes the response “I have no idea what you said.”](./images/so-have-a-good-past/01.webp)
 
-![](./images/so-have-a-good-past/02.webp)
+![Huang continues the quote, “That’s one of the worst”](./images/so-have-a-good-past/02.webp)
 
-![](./images/so-have-a-good-past/03.webp)
+![“elevator pitches I’ve ever heard.”](./images/so-have-a-good-past/03.webp)
 
 The pitch failed. His old boss called it "the worst." And by his own account, he was so nervous in front of Don Valentine at Sequoia that he fumbled that one too.
 
@@ -45,7 +46,7 @@ Jensen says this became one of the lessons of his life. In an interview years la
 
 > "You can get lucky in an interview. But you can't run from your past. So, have a good past."
 
-![](./images/so-have-a-good-past/04.webp)
+![Jensen Huang concludes his advice with “And so have a good past.”](./images/so-have-a-good-past/04.webp)
 
 I've watched Jensen's interviews so many times I could practically recite them. And out of all of them, this is the line most people have never heard. It's not one of the famous quotes. But I think it's the single most important thing Jensen Huang has ever said for the AI era.
 
@@ -117,9 +118,9 @@ Read Jensen's line again.
 
 "You can't run away from your past."
 
-![](./images/so-have-a-good-past/05.webp)
+![Huang says “but you can’t run away from your past”](./images/so-have-a-good-past/05.webp)
 
-![](./images/so-have-a-good-past/06.webp)
+![Huang concludes, “And so have a good past.”](./images/so-have-a-good-past/06.webp)
 
 It sounds frightening. But flip it over and it's hope.
 
