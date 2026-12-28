@@ -44,7 +44,6 @@ export const UI = {
     next: 'Next',
     subscribe: 'Subscribe free',
     read: 'Read',
-    // approved 2026-10-27 (대표님 headline)
     footerTagline: 'Know where the AI world is heading. Build your solution based on the future.',
     copyright: '© 2026 ai storians. All records kept.',
     colophon: 'Set in Newsreader, Noto Serif KR, Pretendard and JetBrains Mono.',
@@ -78,7 +77,6 @@ export const UI = {
     next: '다음 글',
     subscribe: '무료 구독',
     read: '읽기',
-    // DRAFT 2026-10-27 (대표님 headline, Korean translation)
     footerTagline: 'AI 세상이 어디로 가는지 먼저 읽으세요. 그 미래를 기준으로 솔루션을 만드세요.',
     copyright: '© 2026 ai storians. 모든 기록은 보존된다.',
     colophon: '본문 서체 Noto Serif KR, Newsreader. 제목 밖 글자 Pretendard.',
