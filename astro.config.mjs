@@ -13,7 +13,7 @@ const isKo = (page) => /^\/ko(\/|$)/.test(new URL(page).pathname);
 
 // Only dated articles get lastmod. Use editorial dates even in shallow CI checkouts.
 const dates = new Map();
-for (const [folder, route] of [['essays/en', '/ai-storians'], ['thoughts/en', '/daily-thought'], ['essays/ko', '/ko/essays']]) {
+for (const [folder, route] of [['essays/en', '/ai-storians'], ['thoughts/en', '/daily-thought'], ['essays/published-ko', '/ko/essays']]) {
   for (const file of fs.globSync('src/content/' + folder + '/*.md')) {
     const header = fs.readFileSync(file, 'utf8').split(/^---\s*$/m)[1] ?? '';
     const date = header.match(/^modified: (\d{4}-\d{2}-\d{2})$/m) ?? header.match(/^date: (\d{4}-\d{2}-\d{2})$/m);
@@ -24,7 +24,6 @@ for (const [folder, route] of [['essays/en', '/ai-storians'], ['thoughts/en', '/
 export default defineConfig({
   // www is the live canonical host today (LinkedIn and Substack links point at it)
   site: 'https://www.aistorians.com',
-  vite: { resolve: { alias: { "site-fonts.css": fs.realpathSync(siteConfig.koLive ? "src/styles/korean-fonts.css" : "src/styles/english-fonts.css") } } },
   // keep the exact Squarespace URLs (/ai-storians/<slug>, no trailing slash)
   trailingSlash: 'never',
   build: { format: 'file' },

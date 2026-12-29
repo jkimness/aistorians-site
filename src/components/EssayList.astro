@@ -16,7 +16,7 @@ const t = UI[lang];
       <a href={x.href}>
         <div class="a-meta meta meta-row"><time datetime={x.date.toISOString()}>{t.dateFmt(x.date)}</time>{x.label && <span>{x.label}</span>}</div>
         <div class="a-main">
-          <h3 class="a-title"><EpTitle title={x.title} ep={x.ep} /></h3>
+          <h2 class="a-title"><EpTitle title={x.title} ep={x.ep} /></h2>
           {x.deck && <p class="a-deck">{x.deck}</p>}
         </div>
         <div class="a-thumb">

@@ -1,6 +1,6 @@
 ---
-interface Props { kicker: string; title: string; lede?: string }
-const { kicker, title, lede } = Astro.props;
+interface Props { action?: { href: string; label: string };  kicker: string; title: string; lede?: string }
+const { action, kicker, title, lede } = Astro.props;
 ---
 <header class="page-head">
   <div class="wrap grid">
@@ -8,7 +8,12 @@ const { kicker, title, lede } = Astro.props;
       <p class="kicker">{kicker}</p>
       <h1 class="page-title">{title}</h1>
     </div>
-    {lede && <div class="lede-col"><p class="page-lede">{lede}</p></div>}
+    {lede && <div class="lede-col"><p class="page-lede">{lede}</p>
+      {action && <div class="head-actions">
+        <a class="btn btn--sm" href={action.href}>{action.label}</a>
+        <slot name="resources" />
+      </div>}
+    </div>}
     <slot />
   </div>
 </header>

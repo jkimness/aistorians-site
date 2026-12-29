@@ -2,41 +2,55 @@
 import Base from '../../layouts/Base.astro';
 import PageHead from '../PageHead.astro';
 import FinalCta from '../FinalCta.astro';
-import { ROUTES, type Lang } from '../../i18n';
+import { essayPath, ROUTES, type Lang } from '../../i18n';
 import { copy } from '../../i18n/copy';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const c = copy(lang);
 const s = c.speaking;
+const examples = [
+  'we-are-all-historians-of-the-ai-age-ai-storians',
+  'create-a-tradition',
+  'be-the-one-who-can-say-stop',
+  lang === 'ko' ? 'money-arrives-first' : 'why-jensen-never-says-data-center-anymore',
+];
 ---
 <Base lang={lang} title={c.meta.speaking.title} description={c.meta.speaking.description} path={ROUTES.speaking[lang]} alternates={{ en: ROUTES.speaking.en, ko: ROUTES.speaking.ko }}>
-  <PageHead kicker={s.kicker} title={s.title} lede={s.lede} />
+  <PageHead kicker={s.kicker} title={s.title} lede={s.lede} action={{ href: ROUTES.contact[lang], label: s.cta }}>
+    <a slot="resources" href={`/downloads/jae-kim-speaking-${lang}.pdf`} class="arrow-link" download>
+      {lang === 'ko' ? '연사 소개서 PDF' : 'Speaker profile PDF'}
+    </a>
+  </PageHead>
   <div class="wrap rows">
     <section class="row">
-      <div class="row-label"><p class="kicker">{s.talksTitle}</p></div>
+      <div class="row-label"><h2 class="kicker">{s.talksTitle}</h2></div>
       <div class="row-body talks">
         {s.talks.map((k) => (
-          <div class="talk">
+          <div class="talk" id={`talk-${k.n}`}>
             <span class="n">{String(k.n).padStart(2, '0')}</span>
             <div>
               <h3>{k.title}</h3>
               <p>{k.text}</p>
               <div class="who"><span class="meta">{s.forLabel}</span><span class="label">{k.who}</span></div>
+              <a class="arrow-link example" href={essayPath(lang, examples[k.n - 1])}>
+                {lang === 'ko' ? '관련 글 읽기' : 'Read a related essay'}
+                <span class="visually-hidden"> {k.title}</span>
+              </a>
             </div>
           </div>
         ))}
       </div>
     </section>
     <section class="row">
-      <div class="row-label"><p class="kicker">{s.formatsTitle}</p></div>
+      <div class="row-label"><h2 class="kicker">{s.formatsTitle}</h2></div>
       <div class="row-body"><ul class="formats">{s.formats.map((f) => <li>{f}</li>)}</ul></div>
     </section>
     <section class="row">
-      <div class="row-label"><p class="kicker">{s.bioTitle}</p></div>
+      <div class="row-label"><h2 class="kicker">{s.bioTitle}</h2></div>
       <div class="row-body prose-block"><p>{s.bio}</p></div>
     </section>
     <section class="row">
-      <div class="row-label"><p class="kicker">{s.faqTitle}</p></div>
+      <div class="row-label"><h2 class="kicker">{s.faqTitle}</h2></div>
       <div class="row-body"><dl class="faq">{s.faq.map((f) => <div><dt>{f.q}</dt><dd>{f.a}</dd></div>)}</dl></div>
     </section>
   </div>

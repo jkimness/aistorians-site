@@ -4,12 +4,12 @@ import { z } from 'astro/zod';
 
 // One markdown file per essay per language.
 //   src/content/essays/en/<slug>.md  ->  /ai-storians/<slug>
-//   src/content/essays/ko/<slug>.md  ->  /ko/essays/<slug>
+//   src/content/essays/published-ko/<slug>.md  ->  /ko/essays/<slug>
 // Same file name in both folders = the KR/EN pair (language toggle + hreflang).
 // No series and no seasons: every essay is listed by date, newest first.
 // An ai storians episode sets `ep`, and only its title shows it ("ai storians ep.1").
 const essays = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/essays' }),
+  loader: glob({ pattern: '{en,published-ko}/*.md', base: './src/content/essays' }),
   schema: ({ image }) =>
     z.object({
       title: z.string(),
