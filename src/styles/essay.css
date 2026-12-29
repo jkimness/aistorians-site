@@ -100,3 +100,23 @@
 .answers p { font: 400 17px/1.6 var(--serif); color: var(--ink-2); margin-top: 10px; }
 .answers details { border-bottom: 1px solid var(--hair); padding-block: 14px; }
 .answers summary { cursor: pointer; font: 600 18px/1.35 var(--serif); color: var(--ink); }
+
+.contents {
+  max-width: var(--col);
+  width: calc(100% - 2 * var(--pad));
+  margin: 30px auto 0;
+  border-block: 1px solid var(--hair);
+  font: 550 16px/1.5 var(--sans);
+}
+.contents summary { padding-block: 14px; cursor: pointer; }
+.contents summary::marker { color: var(--accent); }
+.contents ol { margin: 0; padding: 0 0 16px 24px; }
+.contents li::marker { color: var(--accent); font: 500 13px var(--mono); }
+.contents a { display: block; padding-block: 8px; }
+.contents a:hover { color: var(--accent); text-decoration: underline; }
+.byline { flex-wrap: wrap; }
+.article-title, .prose h2 { overflow-wrap: anywhere; }
+@media (max-width: 540px) {
+  .byline .pair { margin-left: 0; }
+  .prose:lang(ko) { font-size: 18px; line-height: 1.85; }
+}

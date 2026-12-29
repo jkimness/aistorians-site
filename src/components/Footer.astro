@@ -25,20 +25,21 @@ const elsewhere = [
         <p>{t.footerTagline}</p>
       </div>
       <div class="footer-col">
-        <h4>{t.sections}</h4>
+        <h2>{t.sections}</h2>
         <ul>
           {NAV.map((k) => <li><a href={ROUTES[k][lang]}>{t.nav[k]}</a></li>)}
-          <li><a href={ROUTES.thoughts[lang]}>{t.nav.thoughts}</a></li>
+          <li><a href={ROUTES.thoughts[lang]}>{t.nav.thoughts}{lang === 'ko' ? ' (영문)' : ''}</a></li>
+          <li><a href={lang === 'ko' ? '/ko/rss.xml' : '/rss.xml'}>RSS</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>{t.elsewhere}</h4>
+        <h2>{t.elsewhere}</h2>
         <ul>
           {elsewhere.map((x) => <li><a href={x.href} rel="me noopener" target="_blank">{x.name}</a></li>)}
         </ul>
       </div>
       <div class="footer-col">
-        <h4>{t.nav.contact}</h4>
+        <h2>{t.nav.contact}</h2>
         <ul>
           <li><a href={ROUTES.contact[lang]}>{t.book}</a></li>
           <li><a class="footer-mail" href={`mailto:${SITE.email}`}>{SITE.email}</a></li>

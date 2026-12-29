@@ -39,15 +39,15 @@ const og = (await getImage({ src: kv, width: 1200, height: 630, fit: 'cover', fo
   </section>
   <div class="wrap rows">
     <section class="row">
-      <div class="row-label"><p class="kicker">{lang === 'ko' ? '어떤 쇼' : 'The show'}</p></div>
+      <div class="row-label"><h2 class="kicker">{lang === 'ko' ? '어떤 쇼' : 'The show'}</h2></div>
       <div class="row-body prose-block"><p style="font-size:clamp(22px,2.2vw,28px);line-height:1.42">{p.about}</p>{p.inKorean && <span class="meta" style="display:block;margin-top:18px">{p.inKorean}</span>}</div>
     </section>
     <section class="row">
-      <div class="row-label"><p class="kicker">{p.hostsTitle}</p></div>
-      <div class="row-body"><div class="pillars" style="grid-template-columns:repeat(2,minmax(0,1fr))">{p.hosts.map((h) => <div class="pillar"><h3>{h.name}</h3><p>{h.text}</p></div>)}</div></div>
+      <div class="row-label"><h2 class="kicker">{p.hostsTitle}</h2></div>
+      <div class="row-body"><div class="pillars hosts">{p.hosts.map((h) => <div class="pillar"><h3>{h.name}</h3><p>{h.text}</p></div>)}</div></div>
     </section>
     <section class="row">
-      <div class="row-label"><p class="kicker">{p.listen}</p></div>
+      <div class="row-label"><h2 class="kicker">{p.listen}</h2></div>
       <div class="row-body">
         <ul class="linklist">
           <li><a href={LINKS.youtubeLive} target="_blank" rel="noopener"><span class="name">{p.liveNote}</span><span class="where">youtube.com/@firesidechathq/live</span></a></li>
