@@ -8,7 +8,7 @@ export async function GET(context: APIContext) {
   return rss({
     title: 'ai storians (한국어)',
     description: COPY.ko.meta.writing.description,
-    site: context.site!,
+    site: new URL('/ko', context.site!),
     items: list.map((e) => ({ title: plainTitle(e.data), description: e.data.deck, pubDate: e.data.date, link: essayPath('ko', slugOf(e)) })),
     trailingSlash: false, // site uses no trailing slash; with it the item links 404
     customData: '<language>ko</language>',

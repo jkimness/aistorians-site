@@ -22,12 +22,12 @@ const bars = Array.from({ length: 64 }, (_, i) => 0.25 + 0.75 * Math.abs(Math.si
         <a href={LINKS.apple} target="_blank" rel="noopener">{lang === 'ko' ? '애플 팟캐스트' : 'Apple Podcasts'}</a>
       </div>
     </div>
-    <a class="pod-screen" href={LINKS.youtubeUploads} target="_blank" rel="noopener" aria-label={p.watchLatest}>
+    <a class="pod-screen" href={LINKS.youtubeUploads} target="_blank" rel="noopener">
       <svg class="wave" viewBox="0 0 128 40" preserveAspectRatio="none" aria-hidden="true">
         {bars.map((b, i) => <rect x={i * 2} y={40 - b * 40} width="1.1" height={b * 40} fill="#f3eee4" />)}
       </svg>
       <span class="play" aria-hidden="true"></span>
-      <span class="cap"><span>{p.watchLatest}</span><span>{lang === 'ko' ? '수, 금' : 'Wed, Fri'}</span></span>
+      <span class="cap"><span>{p.watchLatest}</span><span>YouTube</span></span>
     </a>
   </div>
 </section>

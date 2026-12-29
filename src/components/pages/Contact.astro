@@ -2,13 +2,13 @@
 import Base from '../../layouts/Base.astro';
 import PageHead from '../PageHead.astro';
 import { ROUTES, UI, type Lang } from '../../i18n';
-import { COPY, copy } from '../../i18n/copy';
+import { copy } from '../../i18n/copy';
 import { SITE } from '../../site';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const c = copy(lang);
 const t = UI[lang];
-const mail = COPY.en.contact;
+const mail = c.contact;
 const f = c.contact.fields;
 const types = c.contact.types;
 const s = c.services;
@@ -29,7 +29,7 @@ const typeList = [
   <section class="section">
     <div class="wrap grid">
       <form class="form contact-form-col" method="post" action={action} enctype={enctype} style="grid-column:1 / span 8">
-        {!live && lang === 'en' && (
+        {!live && (
           <div class="mail-note field--full" id="mail-note">
             <p>{mail.mailNote} <a href={action}>{SITE.email}</a>.</p>
             <a class="arrow-link" href={`https://mail.google.com/mail/?view=cm&to=${SITE.email}`} target="_blank" rel="noopener noreferrer">{mail.gmail}</a>
@@ -46,20 +46,20 @@ const typeList = [
           <legend>{c.contact.typeLabel}</legend>
           <div class="choices">
             {typeList.map((x) => (
-              <label class="choice" for={x.id}><input type="radio" id={x.id} name="inquiry" value={x.value} required /><span>{x.value}</span></label>
+              <label class="choice"><input type="radio" id={x.id} name="inquiry" value={x.value} required /><span>{x.value}</span></label>
             ))}
           </div>
         </fieldset>
         <div class="field"><label for="name">{f.name}</label><input id="name" name="name" required autocomplete="name" /></div>
         <div class="field"><label for="email">{f.email}</label><input id="email" name="email" type="email" required autocomplete="email" /></div>
-        <div class="field"><label for="org">{f.org}<span class="opt">{c.contact.optional}</span></label><input id="org" name="organization" autocomplete="organization" /></div>
-        <div class="field"><label for="phone">{f.phone}<span class="opt">{c.contact.optional}</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" /></div>
+        <div class="field"><label for="org">{f.org}<span class="opt"> {c.contact.optional}</span></label><input id="org" name="organization" autocomplete="organization" /></div>
+        <div class="field"><label for="phone">{f.phone}<span class="opt"> {c.contact.optional}</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" /></div>
 
         <fieldset class="field field--full speaking-only">
           <legend class="kicker">{c.contact.speakingTitle}</legend>
           <div class="sub-grid">
             <div class="field"><label for="event">{f.event}</label><input id="event" name="event" /></div>
-            <div class="field"><label for="date">{f.date}</label><input id="date" name="date" placeholder={lang === 'ko' ? '예: 2026년 12월 3일' : 'e.g. Dec 3, 2026'} /></div>
+            <div class="field"><label for="date">{f.date}</label><input id="date" name="date" placeholder={lang === 'ko' ? '예: 3월 12일 오후 2시' : 'e.g. March 12, 2 pm'} /></div>
             <div class="field"><label for="loc">{f.location}</label><input id="loc" name="location" /></div>
             <div class="field"><label for="aud">{f.audience}</label><input id="aud" name="audience" /></div>
             <div class="field field--full">
@@ -74,7 +74,8 @@ const typeList = [
 
         <div class="field field--full"><label for="message">{f.message}</label><textarea id="message" name="message" required></textarea></div>
         <div class="form-foot">
-          <button class="btn" type="submit" aria-describedby={!live && lang === 'en' ? 'mail-note' : undefined}>{!live && lang === 'en' ? mail.mailButton : c.contact.button}</button>
+          {live && <p class="delivery-note">{mail.delivery} <a href="https://web3forms.com/privacy" target="_blank" rel="noopener noreferrer">{mail.privacy}</a></p>}
+          <button class="btn" type="submit" aria-describedby={!live ? 'mail-note' : undefined}>{!live ? mail.mailButton : c.contact.button}</button>
         </div>
       </form>
       <aside class="contact-aside">

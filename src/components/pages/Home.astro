@@ -23,7 +23,7 @@ const serviceHref: Record<string, string> = {
 };
 const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'WebSite', name: 'ai storians', alternateName: ['aistorians', '에이스토리언즈'], url: SITE.url, inLanguage: lang },
-  { '@context': 'https://schema.org', '@type': 'Person', name: 'Jae Kim', alternateName: '제이킴모건', url: SITE.url + ROUTES.about.en, jobTitle: 'Writer and speaker', sameAs: [LINKS.substack, LINKS.morganLetter, LINKS.youtube, LINKS.brunch, LINKS.threads, LINKS.instagram, LINKS.x] },
+  { '@context': 'https://schema.org', '@type': 'Person', name: 'Jae Kim', alternateName: '제이킴모건', url: SITE.url + ROUTES.about[lang], jobTitle: 'Writer and speaker', sameAs: [LINKS.substack, LINKS.morganLetter, LINKS.youtube, LINKS.brunch, LINKS.threads, LINKS.instagram, LINKS.x] },
 ];
 ---
 <Base lang={lang} title={c.meta.home.title} description={c.meta.home.description} path={ROUTES.home[lang]} alternates={{ en: ROUTES.home.en, ko: ROUTES.home.ko }} variant="front" jsonLd={jsonLd}>

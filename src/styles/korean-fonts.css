@@ -1,2 +1,32 @@
 @import '@fontsource-variable/noto-serif-kr/index.css';
 @import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+
+/* These small subsets cover the site. Dynamic ranges above handle new characters. */
+@font-face {
+  font-family: StoriansSerifKR;
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('/fonts/StoriansSerifKR.woff2') format('woff2');
+  unicode-range: U+AC00-D7A3;
+}
+@font-face {
+  font-family: StoriansTextKR;
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('/fonts/StoriansTextKR.woff2') format('woff2');
+  unicode-range: U+AC00-D7A3;
+}
+@font-face {
+  font-family: StoriansSansKR;
+  font-style: normal;
+  font-weight: 45 920;
+  font-display: swap;
+  src: url('/fonts/StoriansSansKR.woff2') format('woff2');
+  unicode-range: U+AC00-D7A3;
+}
+html:lang(ko) {
+  --serif: 'Newsreader Variable', StoriansSerifKR, StoriansTextKR, 'Noto Serif KR Variable', 'AppleMyungjo', serif;
+  --sans: StoriansSansKR, 'Pretendard Variable', 'Apple SD Gothic Neo', sans-serif;
+}
