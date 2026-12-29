@@ -29,6 +29,7 @@ const alts = (Object.entries(alternates) as [Lang, string][]).filter(([l]) => l 
 <!doctype html>
 <html lang={t.htmlLang}>
   <head>
+    {path === '/' && <meta name="naver-site-verification" content="4df9587cc95f2a8a7722a0855ca228ce538e9664" />}
     {path === '/' && <meta name="google-site-verification" content="j1TNIxKD2YtMxqyjVr5M2ZwZxnX-Nwcnz8cYNozJ-bA" />}
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
